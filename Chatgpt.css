@@ -1,9 +1,12 @@
 body {
-  padding: 10px;
+  padding: 100px;
   font-family: Italy;
   background-color: black;
   color:#e8f2ff;
   margin: opx;
+  p{
+      padding: 25px;
+  }
 }
   
 .css{
